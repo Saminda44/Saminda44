@@ -14,7 +14,7 @@
 | Project | What it does | Stack |
 |---|---|---|
 | **[Enterprise-Spare-Parts-AI](https://github.com/Saminda44/Enterprise-Spare-Parts-AI)** | 16-step demand-forecasting and inventory-policy system for a motorcycle spare-parts distributor: ABC-XYZ-FSN classification, backtested forecasts with a sealed holdout, reorder level/quantity policies and a buyer-ready monthly order, served through FastAPI and a React dashboard | Python · statsforecast · LightGBM · XGBoost · pandera · FastAPI · React |
-| **[yamaha_data_engineering_process](https://github.com/Saminda44/yamaha_data_engineering_process)** | Databricks medallion pipeline that turns raw SAP extracts into bronze, silver and gold Delta tables. The gold layer feeds the forecasting engine above | PySpark · Delta Lake · Databricks · SQL |
+| **[spare-parts-ml-data-pipeline](https://github.com/Saminda44/spare-parts-ml-data-pipeline)** | Databricks medallion pipeline that turns raw SAP extracts into bronze, silver and gold Delta tables. The gold layer feeds the forecasting engine above | PySpark · Delta Lake · Databricks · SQL |
 | **[Credit-Risk-Modeling](https://github.com/Saminda44/Credit-Risk-Modeling)** | Credit-risk model built from scratch on real-world financial data, deployed with an interactive Streamlit dashboard | Python · scikit-learn · Streamlit |
 | **[yolo11-object-detection](https://github.com/Saminda44/yolo11-object-detection)** | YOLO11 object-detection model trained on a custom candy dataset | Ultralytics · PyTorch |
 | **[dehydro-lanka](https://github.com/Saminda44/dehydro-lanka)** | Export e-commerce site for dried Ceylon fruit with a Gemini-powered customer-support chatbot | Next.js · Gemini API |
